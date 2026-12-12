@@ -1,7 +1,7 @@
 {
     "app-id": "com.github.tmewett.BrogueCE",
     "runtime": "org.freedesktop.Platform",
-    "runtime-version": "25.08",
+    "runtime-version": "26.08",
     "sdk": "org.freedesktop.Sdk",
     "command": "brogue",
     "finish-args": [
@@ -35,8 +35,8 @@
                 {
                     "type": "git",
                     "url" : "https://github.com/tmewett/BrogueCE.git",
-                    "tag":  "v1.15.1",
-                    "commit": "1ba4240b7a928ddf0ffb772717bf1d433cd63804"
+                    "tag":  "v1.16",
+                    "commit": "66231522a04d5fc71f91e338582e295b1c680ab7"
                 },
                 {
                     "type": "script",
